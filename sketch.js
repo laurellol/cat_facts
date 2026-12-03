@@ -32,7 +32,7 @@ async function setup() {
 }
 
 function draw() {
-    background(220);
+    background("pink");
 
 
     image(paw.image, paw.x, paw.y, 300, 300);
